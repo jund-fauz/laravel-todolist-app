@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary: #007bff;
+    --hover-primary: #5fa5fa;
+}
+
+label:has(input[type="checkbox"]:checked) {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
